@@ -1,6 +1,6 @@
 """Модуль с классом DBManager для работы с данными в БД."""
 import psycopg2
-from typing import List, Tuple, Dict, Any
+from typing import List, Tuple, Dict
 
 
 class DBManager:
